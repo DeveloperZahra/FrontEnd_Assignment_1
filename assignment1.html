@@ -1,0 +1,156 @@
+<html> 
+<head> 
+  <title>Assignment 01 - HTML Page</title>
+</head>
+<body>
+<!-- Heading -->
+ <h1>Welcome to My HTML Assignment Page</h1>
+ <h2>Basic HTML Elements Demo</h2>
+ <h3>Created for Web Development Assignment</h3>
+
+<!-- Paragraph -->
+
+<p>
+ 
+  This is a simple website I created using only HTML,
+   where I experimented with headings, text, images, 
+   lists, tables, and forms. Its purpose is to practice 
+   the basics of building web pages.
+
+</p>
+
+<!-- Link -->
+<p>
+      Visit 
+   <a href="https://www.w3schools.com/html/" target="_blank">
+
+       this HTML tutorial
+   </a>
+   to learn more about HTML.
+</p>
+
+<!-- Image -->
+<h2>Sample Image</h2>
+ <img src="image/360_F_292887204_2wH041phSQo70eqaE9GRqFvn5MmQ4B8w.jpg" alt="Sample FrontEnd Image" />
+
+
+   <!-- List (unordered) -->
+    <h2>Topics Covered in This Page</h2>
+    <ul>
+        <li>Headings and Paragraphs</li>
+        <li>Links and Images</li>
+        <li>Lists</li>
+        <li>Tables</li>
+        <li>Forms and Select Menus</li>
+    </ul>
+
+<!-- Table -->
+    <h2>Sample Table</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <tr>
+            <th>Subject</th>
+            <th>Code</th>
+            <th>Credits</th>
+            <th>Semester</th>
+        </tr>
+
+        <tr>
+            <td>Web Development</td>
+            <td>CS101</td>
+            <td>3</td>
+            <td>Fall</td>
+        </tr>
+
+         <tr>
+            <td>Database Systems</td>
+            <td>CS202</td>
+            <td>4</td>
+            <td>Spring</td>
+        </tr>
+
+         <tr>
+            <td>Programming Basics</td>
+            <td>CS001</td>
+            <td>3</td>
+            <td>Fall</td>
+        </tr>
+    </table>
+
+     <!-- Form -->
+    <h2>Registration Form</h2>
+    <form action="#" method="post">
+        <!-- Name -->
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" />
+        </div>
+        <br />
+
+        <!-- Email -->
+        <div>
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email" />
+        </div>
+        <br />
+
+         <!-- Password -->
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" />
+        </div>
+        <br />
+
+         <!-- Radio Buttons (Male / Female) -->
+        <div>
+            <span>Gender:</span>
+            <label for="male">
+                <input type="radio" id="male" name="gender" value="male" />
+                Male
+            </label>
+            <label for="female">
+                <input type="radio" id="female" name="gender" value="female" />
+                Female
+            </label>
+        </div>
+        <br />
+
+          <!-- Checkboxes -->
+        <div>
+            <span>Interests:</span>
+            <label for="interest1">
+                <input type="checkbox" id="interest1" name="interests" value="coding" />
+                Coding
+            </label>
+
+             <label for="interest2">
+                <input type="checkbox" id="interest2" name="interests" value="design" />
+                Design
+            </label>
+            <label for="interest3">
+                <input type="checkbox" id="interest3" name="interests" value="gaming" />
+                Gaming
+            </label>
+        </div>
+        <br />
+
+         <!-- Select Drop-down (Additional Task) -->
+        <div>
+            <label for="courseSelect">Preferred Course:</label>
+            <select id="courseSelect" name="course">
+                <option value="">-- Select a course --</option>
+                <option value="web">Web Development</option>
+                <option value="db">Database Systems</option>
+                <option value="prog">Programming Basics</option>
+            </select>
+        </div>
+        <br />
+
+          <!-- Button (submit) -->
+        <div>
+            <button type="submit">Submit Form</button>
+        </div>
+    </form>
+
+</body>
+
+</html>
